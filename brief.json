@@ -45,6 +45,42 @@
     ]
   },
   "evening": {
-    "items": []
+    "items": [
+      {
+        "title": "Antigravity CLI 1.6.3：远程 Agent 能直接看 /diff 了",
+        "note": "12月23日发布，紧跟昨天的1.6.2：--remote-agent 会话新增 /diff，能看远程仓库的全部改动和逐轮 diff，还不用唤醒已停的环境。对老大就是云端猫干完活，不用拉回本地就能先审它改了啥。来源：Tesseract 引官方 changelog",
+        "url": "https://tesseract.dev/reports/coding-agents/antigravity-cli/1.6.3/"
+      },
+      {
+        "title": "Antigravity 2.43.0：Remote Agents 对所有个人套餐开放",
+        "note": "12月22日发版、今天报道确认，早报没报这条：以前按套餐档位限制的网页版 Remote Agents，现在所有个人 Google 账号套餐都能用，还加了 CSV/HTML 预览、/theme 主题和桌面与云端插件同步。老大出门用浏览器就能派云端猫，不用守着电脑。来源：vibecoding.inc 引官方 changelog",
+        "url": "https://vibecoding.inc/articles/googles-antigravity-desktop-app-2-43-0-opens-remote-agents-to-all-plans"
+      },
+      {
+        "title": "Codex 0.180.0 正式版落地：早报的 alpha 转正了",
+        "note": "新进展：早报说 alpha.27 先别追，今天正式版已发。codex exec/review 新增 --effort，符合条件的 workspace-write 会话默认自动审批审查，长跑 MCP 任务能看实时进度。老大可以更新了，审查猫默认上岗。来源：vibecoding.inc 引 OpenAI 发布说明",
+        "url": "https://vibecoding.inc/articles/openai-codex-cli-0-180-0-reasoning-effort-and-mcp-task-tracking"
+      },
+      {
+        "title": "今晚提醒：GPT-5.6 Sol 今夜退役，Codex 线程会自动换模型",
+        "note": "OpenAI 定在12月23日10:00 PT（北京时间12月24日凌晨2点）把 GPT-5.6 Sol 移出 ChatGPT，Sol/Terra 同时离开 Work 和 Codex；Codex 旧线程下次发消息自动切到 GPT-6.2 Sol / GPT-6.1 Terra。老大有 Sol 对话要留的，今晚睡前先导出。来源：Notebookcheck",
+        "url": "https://www.notebookcheck.net/ChatGPT-retires-GPT-5-6-Sol-today-What-to-save-before-it-goes.1486925.0.html"
+      },
+      {
+        "title": "Perplexity 编程 Agent 登陆 Windows：本地、远程、云端三选一",
+        "note": "12月23日报道：Perplexity for Engineering 在 Mac 之后上了 Windows，能在本机、连接的远程机器或云端写代码、跑测试、开 PR，还能导入 Codex/Claude Code 的对话和 MCP。老大那台 Windows 可以瞄一眼，不过要连远程机时先想清权限。来源：Free Press Journal",
+        "url": "https://www.freepressjournal.in/amp/tech/perplexity-for-engineering-is-now-available-on-windows-what-it-offers-to-developers-how-to-use-it"
+      },
+      {
+        "title": "AI Studio 免费档盘点：Helium 进了免费名单，共9个模型",
+        "note": "12月23日的免费档目录把 Gemini Helium 列入免费名单（5-30 RPM 不等），2.5 系列已退役、旧请求会自动路由。提醒一句：这是博客汇总不是 Google 官方配额表，老大真要薅免费额度先在 AI Studio 控制台核对。来源：The Free Tier Gazette",
+        "url": "http://blog.claymarkmugs.com/article/google-ai-studio-free-tier-9-models-december-changes-and-mistakes-to-a/"
+      },
+      {
+        "title": "点缀：Unity / Unreal / Godot 三引擎 AI 能力横评",
+        "note": "12月23日的对比文结论很直白：Unity 的 AI 产品化最靠前，Unreal 靠 NVIDIA ACE 做 AAA 级 NPC，Godot 没官方 AI 产品线但轻量开源、GDScript 让 LLM 写起来准，配外部 Agent 工具链是独立开发的务实路线——正好是老大现在这套。来源：PlayForge",
+        "url": "https://chuangyouweilai.games/news/game-engine-ai-features-comparison-2026"
+      }
+    ]
   }
 }

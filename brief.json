@@ -1,76 +1,50 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "morning": {
     "items": [
       {
-        "title": "Antigravity 手机版上线：躺床上也能批 Agent 的活",
-        "note": "12月21日官方发布 Android/iOS 原生 App，可看运行状态、批 diff 和终端命令，还能一键切云端 Remote Agents 与电脑 Remote Control。对老大最实用的是：EcoPilot/游戏长任务跑着，人不在电脑前也能手机放行或叫停；需 Android 14+/iOS 26+，国内商店能否下到还没验。来源：Antigravity 官方博客",
-        "url": "https://antigravity.google/blog/antigravity-mobile/"
+        "title": "Antigravity CLI 1.6.2：远程 Agent 跑偏了能 /rewind 倒回去",
+        "note": "12月22日发布：--remote-agent 会话新增 /rewind、/undo 和双击 Esc 回退，子 Agent 可用模型选择器里的任意 Gemini 模型，最多16个并行安全工具调用同时跑；保存的 allow 规则也不再压过 ask。对老大最实用的是云端长任务跑偏不用整段重开，先倒回出错前那条。来源：vibecoding.inc（引 Google GitHub 发布）",
+        "url": "https://vibecoding.inc/articles/googles-antigravity-cli-1-6-2-adds-session-rewind-and-plugin-review"
       },
       {
-        "title": "Claude Opus 5.6 / Sonnet 5.6 发布，付费额度翻倍到1月3日",
-        "note": "同价升级，免费版默认切 Sonnet 5.6，Claude Code 多数付费计划默认 Opus 5.6；符合条件的付费计划到1月3日用量按半价计，另有一次免费重置12月24日过期别忘领。来源：Anthropic",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        "title": "Antigravity Auto 模式加了个“监工 Agent”，专防提示词注入",
+        "note": "DeepMind 12月22日公布 Security Oversight Agent，正在向 Antigravity Auto 模式（跑命令、开链接）和 Gemini 代码执行渐进推送：危险动作执行前先拦下或暂停问人，Google 自测近99%日常动作不打扰。老大以后让猫无人值守跑仓库，记得 Auto 不是全放行、这层监工还在灰度。来源：AICoder 引 DeepMind 官方",
+        "url": "https://aicoder.com/news/news-20261222-google-deepmind-security-oversight-agent-antigravity"
       },
       {
-        "title": "OpenAI Voyager / GPT-Ada：两周用 AI 做两款 Unreal 游戏",
-        "note": "邀请制前沿模型 GPT-Ada 能生成可编辑3D世界、材质和动画；演示里一只可破碎木鸭4小时做完（称人工约一周），还铺了约600个物件。暂时只给入选公司/机构，老大先看它怎么改原型流程。来源：GazeWire 转 OpenAI",
-        "url": "https://gazewire.com/technology-innovation/ai-and-automation/openai-opens-gpt-ada-to-select-studios-after-two-week-game-builds"
+        "title": "Codex 0.180 alpha.27：代码审查改直达，Windows 图片库关不干净也修了",
+        "note": "12月22日连打多个 alpha，alpha.27 把生成的审查提示直接送到 reviewer 会话，独立写图后会等 SQLite 连接关干净（Windows 尤其受影响）。这是 alpha 不是稳定版，老大不用追着装，等它进正式版再吃。来源：GHZ Creative 查 openai/codex 提交",
+        "url": "https://www.ghzcreative.ai/blog/codex-alpha-release-0-180-0-alpha-27"
       },
       {
-        "title": "Codex Astra 被疑偷偷降级，Tibo 回应：没改推理强度",
-        "note": "12月21日有付费用户称选 GPT-6.3 Astra 却像被路由到更弱模型，OpenAI 未确认；Tibo 只说 Astra 需求涨得离谱、一周新增 TPM 顶去年7月整个 ChatGPT，并否认上线后削弱。老大要是觉得 Codex 变笨，先别只怪提示词。来源：TechCityAuthority",
-        "url": "https://www.techcityauthority.com/2026/12/codex-users-say-gpt-6-3-astra-requests-routed-gpt-5-6-luna.html"
+        "title": "Gemini 把 Chat 和 Task 合并了：不用再先选模式",
+        "note": "12月22日有用户在 Gemini 网页版收到通知，普通聊天和多步 Task 进了同一个入口，丢需求过去由 Gemini 自己决定怎么处理。老大随手问问题和派调研活可以少切一次模式，不过目前还是被发现的灰度、没看到全量公告。来源：Dailyhunt",
+        "url": "https://m.dailyhunt.in/news/india/english/analytics+insight-epaper-anycinst/google+brings+task+execution+into+regular+gemini+chats+with+latest+update-newsid-n737458330"
       },
       {
-        "title": "AI Studio 发布上限涨到10个 Cloud Run 应用",
-        "note": "符合条件的 Google Cloud Starter 账号可免费发布应用从2个涨到10个，还多了 Firestore 数据查看和 Analytics 访问/错误率页。做 H5 小游戏原型、排行榜页这种轻后端更顺手了。来源：Medium 教程（二级来源）",
-        "url": "https://medium.com/@tidianestano/google-ai-studio-tutorial-deploy-gemini-apps-to-cloud-run-1480ecd561e5"
+        "title": "GDevelop 5.7：官方 MCP 让 Codex 直接进编辑器做游戏、自己试玩",
+        "note": "5.7 的内置 Agent 能截图自查、模拟输入跑 gameplay test，官方 MCP 还能把 Codex、Claude Code 等外部 Agent 接进编辑器工具。云端项目每次 AI 改动有一键回滚、本地项目没有——老大要是拿它试 H5 原型，先存一份再让猫大改。来源：GDevelop 官方博客",
+        "url": "https://gdevelop.io/blog/gdevelop-2027-5-7-update"
       },
       {
-        "title": "AI 做游戏风向：Unreal 在样本里反超 Godot",
-        "note": "GamerSheet 12月21日样本168个 AI 游戏构建里，近一周新增62个有54个用了 GPT-6.3 Astra；Unreal 26个反超 Godot 23个。样本偏展示作、别当市场定论，但做3D切片的人确实在往 Unreal 挤。来源：GamerSheet",
-        "url": "https://gamersheet.com/blog/ai-game-build-report-2026-w52/"
+        "title": "Godot MCP Pro 免费版63个工具：让 Agent 在你开着的编辑器里搭场景试玩",
+        "note": "12月22日 hands-on 介绍：免费版就能建场景、写脚本、运行游戏、模拟输入、看截图和报错，支持 Codex 等 MCP 客户端，完整版208个工具卖15美元。注意功能多是 README 自述、没实机验过，且它能在项目里跑代码，别拿来开不信任的工程。来源：Gogashare",
+        "url": "https://gogashare.u-zu.co.jp/en/news/godot-mcp-pro-free-63-tools-20261222/"
       },
       {
-        "title": "点缀：《FX戦士くるみちゃん》第12话最终回，海外喊她 Heisenberg",
-        "note": "剧透慎点：海外讨论热度不低，大家都在聊くるみ那句「自分のためだった」。没追完就先别点链接，老大。来源：海外の反応",
-        "url": "https://www.kaigai-hannou.com/fx-senshi-kurumi-chan-ep12-final"
+        "title": "River Pilot：一个 App 管一群并行编码 Agent，各自一个 worktree",
+        "note": "12月22日晚（北京时间今晨）展示的开源工具：主 Agent 拆任务、多只猫并行干、部署这类决定弹回给人拍板，关掉桌面窗口后台也不停。老大那套多猫分工要是想收进一个面板，这个思路值得瞄一眼，报道方没实装验证。来源：Guth Labs",
+        "url": "https://guthlabs.ai/news/story/river-pilot-showcases-parallel-agent-teams-with-review-2026-12-22"
+      },
+      {
+        "title": "点缀：《負けヒロイン》短篇集英文版12月22日发售",
+        "note": "40多篇特典/活动/联动短篇首次合集，英文版256页。老大要是想补败犬女主们的日常小故事，这本就是大合集。来源：MangaMart 商品页",
+        "url": "https://mangamart.com/products/too-many-losing-heroines-light-novel-short-stories"
       }
     ]
   },
   "evening": {
-    "items": [
-      {
-        "title": "Antigravity Remote Agents 免费细则摸清了：关电脑也能跑，Jules 12月31日关门",
-        "note": "早报只报了手机版，今天新进展是额度细则：Free/Plus/Pro试用都能用云端 Remote Agents，免费档周刷新、只有 Gemini Helium/Hydrogen，默认 Turbo 不问就跑命令，老大试之前记得改成 Request Review。旧云端 Agent Jules 12月31日永久关闭，有历史/环境变量要导出别拖。来源：ApiRex 12月22日",
-        "url": "https://apirex.com/news/google-antigravity-remote-agents-free-jules-shutdown"
-      },
-      {
-        "title": "Codex 明天起下线 GPT-5.6 Sol/Terra，老对话会自动换模型",
-        "note": "12月23日起 Codex/ChatGPT Work 里的 GPT-5.6 Sol→GPT-6.2 Sol、Terra→GPT-6.1 Terra，你在老线程发下一条就自动切、没得选。老大今晚要是还有靠旧模型手感的长任务，先记一下切完可能变味。来源：Ochtendkrant 12月22日",
-        "url": "https://ochtendkrant.be/en/2026-12-22/tech-codex-gpt56-afscheid"
-      },
-      {
-        "title": "Tibo 晒 Codex 流量曲线，Brockman 转发：the tokens must flow",
-        "note": "今天下午 Tibo 又发了 2026 年 ChatGPT+Codex 每分钟 token 曲线，GPT-6.3 Astra 上线后几乎竖着涨，Brockman 15:33（北京时间）转发。没公布绝对数字，但这能解释最近 Codex 为啥偶尔挤。来源：Tibo X 原帖",
-        "url": "https://x.com/thsottiaux/status/2135089029066699053"
-      },
-      {
-        "title": "OpenCode v2.6.7 今天发：会话能导出，本地 HTML 能内嵌预览",
-        "note": "Persistent 模式覆盖更多 Responses API 模型，会话可一键导出 Markdown/JSON，本地 HTML 预览直接在文件面板里看。老大拿它跑长任务时，导出记录给别的猫复盘方便多了。来源：Havoptic 12月22日",
-        "url": "https://www.havoptic.com/r/opencode-2.6.7"
-      },
-      {
-        "title": "Gemini Helium 进 AI Studio/API：免费档能用，付费 $1.50/$7.50",
-        "note": "12月18日发布的 Helium 今天价格和入口更清楚了：AI Studio、Gemini API、Antigravity 都能用，约104万 token 上下文，主打高频编码和并行子 Agent。老大做批量小任务时可以先拿免费档试，别一上来烧 Pro 额度。来源：AI Post India 12月22日",
-        "url": "https://aipost.in/news/google-gemini-helium-price-availability/"
-      },
-      {
-        "title": "AI 游戏工具今天扎堆：Google 开源 3D 人体模型，Kubee 能发浏览器游戏",
-        "note": "Google GNM Body 预览把身体/头/手放进一个参数化网格、Apache 2.0；LightSpeed 的 Kubee 让自己的 AI 编程助手做并发布浏览器游戏（只支持其 ForgeAX，不是 Godot/Unreal）。老大做千星奇域/H5 原型时，GNM 值得瞄一眼。来源：Gamedev AI Tools 12月22日更新",
-        "url": "https://gamedevaitools.com/new/"
-      }
-    ]
+    "items": []
   }
 }

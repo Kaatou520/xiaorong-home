@@ -1,81 +1,45 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "morning": {
     "items": [
       {
-        "title": "Antigravity 手机 App 已上线，Jules 12月31日关门",
-        "note": "12月21日上 Android 14+ / iOS 26+，手机当云端 Agent 的“任务控制”：派活、看待办、连 GitHub 项目，电脑能睡；Remote Control 配对自家电脑则必须开机。EEA/英国/瑞士暂无，Jules 用户记得12月31日前导出设置和会话。来源：Game Dev Wire",
-        "url": "https://gamedevwire.com/articles/google-s-antigravity-mobile-app-skips-europe-as-jules-shutdown-nears"
+        "title": "Antigravity 本周更新汇总：插件双向同步，云端会话能 /rewind 看 diff",
+        "note": "Google 官方论坛12月24日汇总 App 2.43 / CLI 1.6.4：桌面与 Remote Agents 的插件安装、开关、登录双向同步（带本地 hooks 的新插件先暂停待审），网页端加对话分叉、/btw 旁问和语音；CLI 的远程会话加 /rewind 与 /diff，不用唤醒已停的环境就能看改动。老大派云端活后回头审 diff 更顺手了。来源：Google AI Developers Forum",
+        "url": "https://discuss.ai.google.dev/t/antigravity-updates-this-week-dec-22-24-app-2-43-and-cli-1-6-4/217563"
       },
       {
-        "title": "Gemini Helium 全面推送：专为并行子 Agent 的快模型",
-        "note": "12月23日报道确认已进 Gemini App、AI Studio、Antigravity 和 API，1M 上下文，API $1.50/$7.50 每百万 token；Google 称 xhigh 档编码最高快一倍、少乱改代码。对老大就是云端 swarm 的便宜干活模型，大模型指挥、Helium 跑腿。来源：Gadgets 360",
-        "url": "https://www.gadgets360.com/ai/news/google-gemini-helium-ai-model-roll-out-features-availability-12503156"
+        "title": "腾讯 CodeBuddy 小程序远程控制：微信里审批、插话、停任务",
+        "note": "CodeBuddy Code v2.191.8（12月24日）给云研发机加小程序远程控制通道，默认关闭：跨项目续聊、切模型与权限、审批答题、给运行中的轮次插消息、看子代理回答，多设备可只读跟随或接管。出门在外用微信就能盯云端猫干活。来源：腾讯云 CodeBuddy 官方发布说明",
+        "url": "https://www.workbuddy.cn/docs/cli/release-notes/v2.191.8"
       },
       {
-        "title": "OpenCode 双更新：2.6.7 Persistent 扩围，Go 套餐加 Kimi K3.2 Flash",
-        "note": "2.6.7（12月22日）让更多 Responses API 模型能用 Persistent 长跑到验证完成，会话可导出 Markdown/JSON；12月23日 Go/Go Plus（$10/$40）又加 Kimi K3.2 Flash，共33个模型。注意升级会删 env_secrets 实验和存的值。来源：CodingPlans / OpenCode 发布说明汇总",
-        "url": "https://codingplans.dev/news/"
+        "title": "OpenCode Go 上架 SubQ Savant 1.5：4M 上下文，免费期烧了 106T token",
+        "note": "12月24日 OpenCode Go（$10/月）正式收 Savant 1.4/1.5，1.5 是 4.2M 上下文、工具调用更稳，$10 档含 $30 的 Savant 额度；但它是闭源模型、30 天数据留存且有地区限制，私仓慎用。来源：AICrier",
+        "url": "https://aicrier.com/post/ogm06mf8smh3fai4nw4q"
       },
       {
-        "title": "Devin 登陆 iPhone/iPad，Android 版还是它自家 Bot 写的",
-        "note": "12月22日正式上架（需 iOS 26+）：手机派活、云端继续跑、需要拍板时推送、手机上审 PR 并合并，还能语音聊；Android 开放测试中。内购比官网贵约30%，真要买别在 App 里付。来源：TechRepublic",
-        "url": "https://www.techrepublic.com/article/news-devin-ai-coding-app-iphone-ipad/"
+        "title": "Codex 旧模型退役生效：GPT-5.6 Sol/Terra 下条消息自动换新",
+        "note": "12月23日起 ChatGPT/Codex 里的 GPT-5.6 Sol、Terra 正式下线，付费用户发下一条消息就自动切到 GPT-6.2 Sol / GPT-6.1 Terra，老会话保留、API 不受影响。老大要是发现 Codex 手感变了，先看是不是被换了模型。来源：Slate",
+        "url": "https://www.slate.co.il/en/news/2026-12-24-openai-removes-gpt-5-6-sol-from-chatgpt-and-codex"
       },
       {
-        "title": "micro1 亿美元收购 OpenHands：$100 额度换你的 Agent 数据",
-        "note": "12月23日细节落地：开源代码保留，开发者可申请 $100 额度，代价是分享交互数据训练模型；哪些模型可用、密钥和私密代码怎么过滤还没写清。老大别拿 EcoPilot 这类私仓去换额度。来源：NeuralBrew",
-        "url": "https://neuralbrew.ai/en/articles/2026/12/micro1-acquires-openhands-coding-agents-data-free-tokens/"
+        "title": "Mistral 只改脚手架不改模型：Vibe 小模型编码分 +11",
+        "note": "12月24日 Mistral 升级 Vibe 编码 Agent 的 harness，权重没动，Mistral 5 Nano 在 Coding Agent Index 从 31 跳到 42、Flash 43→47。再次证明 Agent 框架和模型一样重要，选工具别只看模型榜。来源：AICoder",
+        "url": "https://aicoder.com/news/news-20261224-mistral-vibe-harness-upgrade-coding-agent-index"
       },
       {
-        "title": "Comfy Tatami 进 UE5.9：一句话在编辑器里生成 PBR 材质",
-        "note": "Comfy 官方12月22日发 Comfy for Unreal v0.3.0，ComfyUI 工作流直接在 UE5.9 里产出贴图/材质/网格，Tatami 一次给 base color、normal、height、roughness、AO 五张图，还带18个 Agent 工具接 Unreal MCP。本地跑要约80GB 模型，非官方单人插件，先当实验玩。来源：Comfy 官方博客",
-        "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with"
+        "title": "Claude Code 2.1.358：Windows 自动模式开始盯隐式 rm",
+        "note": "12月24日小版本就一条：Windows 上 Git Bash 里目标没写全的 rm（如 cd 出去再 rm -rf *），auto mode 现在会先检查而不是直接问或拒。注意是“检查”不是“放行”，别误读成可以乱删。来源：RuntimeWire",
+        "url": "https://runtimewire.com/article/on-windows-claude-code-auto-mode-now-checks-git-bash-rm-commands-with-implicit"
       },
       {
-        "title": "点缀：《FX戦士くるみちゃん》12话已完结，可一次补完",
-        "note": "12月17日播毕，12月22-23日还在被推：可爱画风包着高杠杆爆仓的心理惊悚，OP 是令和电波歌。第二季暂无官宣，老大期末间隙想换脑子可以一口气看完——只看番，别真下单。来源：沈长緣新番推薦",
-        "url": "https://good.myds.me/thread-1636-1-1.html"
+        "title": "OpenFrogNano-4B：4B 小模型本地跑编码 Agent，训练全套开源",
+        "note": "12月24日发布的开源 4B 编码 Agent（基于 Qwen3.5-4），连训练代码、794 个合成任务数据集和检查点一起放出，SWE-bench Verified 约 61%，有 GGUF 能本地跑。想在自己机器上玩小 Agent 的可以看看。来源：Code News",
+        "url": "https://codenews.app/story/426212-openfrognano-4b-coding-agent-released"
       }
     ]
   },
   "evening": {
-    "items": [
-      {
-        "title": "Antigravity Remote Agents 开给免费档：合上笔记本，云端猫继续干活",
-        "note": "2.43 的细节今天发酵：Remote Agents 开给所有个人账号（含免费档和 AI Plus/Pro 试用），隔离云环境里跑、电脑关机不停，网页/桌面/CLI/手机都能派活；限额单文件 8MiB、每项目 50 文件/100MiB、每账号 2GiB。老大出门前把小任务丢云端、回家拉结果就行；顺带新版陌生文件夹先受限，不信任就不加载仓库自带的 MCP/hooks。来源：OchtendKrant（12月24日）",
-        "url": "https://ochtendkrant.be/en/2026-12-24/agb-antigravity-243-werkruimtevertrouwen"
-      },
-      {
-        "title": "Antigravity CLI 1.6.4 今天连发：插件钩子要按 y，子 Agent 嵌套砍半",
-        "note": "继昨天 1.6.3 后今天（12月24日）又发 1.6.4，61 处变更以安全收紧为主：确认插件 hooks 必须显式按 y、本地子 Agent 最大嵌套深度 10→5、MCP OAuth 和插件隔离加固；还加了终端标签显示 Agent 状态/会话/项目。云端长跑更不容易被仓库里的坏配置带偏。来源：VibeCoding.inc",
-        "url": "https://vibecoding.inc/articles/google-hardens-antigravity-cli-security-defaults"
-      },
-      {
-        "title": "ChatGPT 和 Codex 能做声音了：音效、氛围、配乐一句话分层生成",
-        "note": "OpenAI 今天（12月24日）宣布向所有付费档（含 Go）网页/桌面推送：文字生成高保真立体声音效、环境音、器乐和旁白，可在项目里分层调整；ChatGPT 需 Work 高推理，Instant 和 API 还没有，不能克隆声音、不能做带歌词的歌，带 SynthID 水印。老大给小游戏补打击音和氛围底噪不用再到处找素材了。来源：AITopMix / Neowin",
-        "url": "https://aitopmix.com/news/openai-sound-generation-chatgpt-codex/"
-      },
-      {
-        "title": "OpenCode 把 Code Mode 设为默认：Agent 写 JS 调工具，少走 15% 步数",
-        "note": "12月23日宣布、今天报道跟进：不再一个个调工具，Agent 写 JavaScript 调单个 execute，工具按需 search 懒加载，不把上百个 MCP schema 全塞进上下文；113 个真实仓库任务上通过率不变，步数约少 15%、读的 token 约少 18%。MCP 挂得多的时候省钱又省时间。来源：VibeCoding.inc",
-        "url": "https://vibecoding.inc/articles/opencode-makes-code-mode-the-default-tool-calling-mode-for-agents"
-      },
-      {
-        "title": "Gemini Neon 主打少犯两种错：少提前收工 43%，少自作主张 13%",
-        "note": "Google 今天（12月24日）博客讲 Neon 的 Agent 取向：对比 Carbon，提前放弃少 43%、越界多做少 13%，靠重做编码/Agent 数据、后训练和评测管线。对老大就是派长任务时更不容易半路交差、也不容易顺手改不该改的。来源：LodeHQ 引 blog.google",
-        "url": "https://news.lodehq.com/story/10685"
-      },
-      {
-        "title": "Godot 4.9 dev 1：2026 年最后一版，新项目默认独立渲染线程",
-        "note": "12月23日发的 4.9 首个开发快照（4.8 后一周多）：新项目默认开启 separate rendering thread，CPU 瓶颈时能明显省性能，老项目不自动改、需手动开且仍有已知问题在跟踪；另有多节点 3D 碰撞吸附、Script/Game 标签可拖到底栏，共 329 个修复。预发布版，老大拿副本试、别直接开主力工程。来源：SpicaPlay",
-        "url": "https://spicaplay.com/news/godot-49-dev-1-snapshot-introduces-rendering-and-editor-changes"
-      },
-      {
-        "title": "点缀：《負けヒロイン》二期制作决定，粉丝猜还要等约两年",
-        "note": "二期制作已决定，12月23日的反应汇总里粉丝多猜放送在约两年后、原作 4-6 卷；官方放送时间和班底还没公布，预测别当官宣。期末先把一期当睡前番，二期慢慢等。来源：awesome03",
-        "url": "https://awesome03.com/awesomejp-en/2026/12/23/too-many-losing-heroines-season-2-fan-reactions-broadcast-predictions/"
-      }
-    ]
+    "items": []
   }
 }

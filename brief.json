@@ -40,6 +40,42 @@
     ]
   },
   "evening": {
-    "items": []
+    "items": [
+      {
+        "title": "Antigravity Remote Agents 开给免费档：合上笔记本，云端猫继续干活",
+        "note": "2.43 的细节今天发酵：Remote Agents 开给所有个人账号（含免费档和 AI Plus/Pro 试用），隔离云环境里跑、电脑关机不停，网页/桌面/CLI/手机都能派活；限额单文件 8MiB、每项目 50 文件/100MiB、每账号 2GiB。老大出门前把小任务丢云端、回家拉结果就行；顺带新版陌生文件夹先受限，不信任就不加载仓库自带的 MCP/hooks。来源：OchtendKrant（12月24日）",
+        "url": "https://ochtendkrant.be/en/2026-12-24/agb-antigravity-243-werkruimtevertrouwen"
+      },
+      {
+        "title": "Antigravity CLI 1.6.4 今天连发：插件钩子要按 y，子 Agent 嵌套砍半",
+        "note": "继昨天 1.6.3 后今天（12月24日）又发 1.6.4，61 处变更以安全收紧为主：确认插件 hooks 必须显式按 y、本地子 Agent 最大嵌套深度 10→5、MCP OAuth 和插件隔离加固；还加了终端标签显示 Agent 状态/会话/项目。云端长跑更不容易被仓库里的坏配置带偏。来源：VibeCoding.inc",
+        "url": "https://vibecoding.inc/articles/google-hardens-antigravity-cli-security-defaults"
+      },
+      {
+        "title": "ChatGPT 和 Codex 能做声音了：音效、氛围、配乐一句话分层生成",
+        "note": "OpenAI 今天（12月24日）宣布向所有付费档（含 Go）网页/桌面推送：文字生成高保真立体声音效、环境音、器乐和旁白，可在项目里分层调整；ChatGPT 需 Work 高推理，Instant 和 API 还没有，不能克隆声音、不能做带歌词的歌，带 SynthID 水印。老大给小游戏补打击音和氛围底噪不用再到处找素材了。来源：AITopMix / Neowin",
+        "url": "https://aitopmix.com/news/openai-sound-generation-chatgpt-codex/"
+      },
+      {
+        "title": "OpenCode 把 Code Mode 设为默认：Agent 写 JS 调工具，少走 15% 步数",
+        "note": "12月23日宣布、今天报道跟进：不再一个个调工具，Agent 写 JavaScript 调单个 execute，工具按需 search 懒加载，不把上百个 MCP schema 全塞进上下文；113 个真实仓库任务上通过率不变，步数约少 15%、读的 token 约少 18%。MCP 挂得多的时候省钱又省时间。来源：VibeCoding.inc",
+        "url": "https://vibecoding.inc/articles/opencode-makes-code-mode-the-default-tool-calling-mode-for-agents"
+      },
+      {
+        "title": "Gemini Neon 主打少犯两种错：少提前收工 43%，少自作主张 13%",
+        "note": "Google 今天（12月24日）博客讲 Neon 的 Agent 取向：对比 Carbon，提前放弃少 43%、越界多做少 13%，靠重做编码/Agent 数据、后训练和评测管线。对老大就是派长任务时更不容易半路交差、也不容易顺手改不该改的。来源：LodeHQ 引 blog.google",
+        "url": "https://news.lodehq.com/story/10685"
+      },
+      {
+        "title": "Godot 4.9 dev 1：2026 年最后一版，新项目默认独立渲染线程",
+        "note": "12月23日发的 4.9 首个开发快照（4.8 后一周多）：新项目默认开启 separate rendering thread，CPU 瓶颈时能明显省性能，老项目不自动改、需手动开且仍有已知问题在跟踪；另有多节点 3D 碰撞吸附、Script/Game 标签可拖到底栏，共 329 个修复。预发布版，老大拿副本试、别直接开主力工程。来源：SpicaPlay",
+        "url": "https://spicaplay.com/news/godot-49-dev-1-snapshot-introduces-rendering-and-editor-changes"
+      },
+      {
+        "title": "点缀：《負けヒロイン》二期制作决定，粉丝猜还要等约两年",
+        "note": "二期制作已决定，12月23日的反应汇总里粉丝多猜放送在约两年后、原作 4-6 卷；官方放送时间和班底还没公布，预测别当官宣。期末先把一期当睡前番，二期慢慢等。来源：awesome03",
+        "url": "https://awesome03.com/awesomejp-en/2026/12/23/too-many-losing-heroines-season-2-fan-reactions-broadcast-predictions/"
+      }
+    ]
   }
 }

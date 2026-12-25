@@ -40,6 +40,37 @@
     ]
   },
   "evening": {
-    "items": []
+    "items": [
+      {
+        "title": "Antigravity 云端 Agent 对免费账号开放，假期还重置了 Gemini 额度",
+        "note": "早报报了插件同步，今晚补新进展：Remote Agents 已对所有个人账号开放（含免费档，之前要 Pro/Ultra），手机上派活、电脑不用开机；12月24日 Varun Mohan 还发了假期额度重置，且不影响原有刷新时间。顺带一提，老云端 Agent Jules 12月31日关停。老大出门派云端猫的门槛又低了。来源：Slate",
+        "url": "https://www.slate.co.il/en/news/2026-12-25-google-makes-antigravity-cloud-agents-free"
+      },
+      {
+        "title": "Antigravity 的 Auto 模式多了个“保安”：DeepMind 安全监督 Agent",
+        "note": "DeepMind 12月21日公布、今天有详细解读：一个独立系统在 Agent 执行命令、打开链接前先审查，可放行/暂停/拦截，外部测试里提示注入成功率从 1.287% 降到 0.445%；但跨会话拆分的攻击仍可能漏，记忆每会话重置。老大用 Auto 时别开 Turbo（关沙盒），有真凭证的机器尤其。来源：Reef Sentinel",
+        "url": "https://www.reef-sentinel.net/m/n/443"
+      },
+      {
+        "title": "Codex 今天又有人撞 invalid_prompt：无害提示被误拦，问题跟模型走",
+        "note": "12月24–25日 openai/codex 里集中冒出“prompt 涉嫌违规”的误拦，今天 06:28 UTC 又有新 issue；报告显示同一账号 GPT-6 系全挂、GPT-5.6 正常，像服务端误判，OpenAI 尚未确认。老大要是 Codex 突然拒答，先别改提示词，换模型或等一等。来源：Poixe AI Blog",
+        "url": "https://poixeai.github.io/blog/posts/en/codex-invalid-prompt-error/"
+      },
+      {
+        "title": "Google AI Studio Build 已做出 5000 万个应用",
+        "note": "产品负责人 Logan Kilpatrick 今天在 X 上说，自 2026 年 2 月中以来用户在 AI Studio Build 里直接做出了 5000 多万个应用。浏览器里描述需求就能出小应用这条路，量已经大得离谱，老大随手试原型可以先去那儿。来源：Syntorak 转述 Logan Kilpatrick",
+        "url": "https://www.syntorak.com/ai-news/2026-12-25"
+      },
+      {
+        "title": "圣诞节实测十大开源编码 Agent：OpenCode 236k 星居首，默认权限差很多",
+        "note": "Incube 今天逐个核了 GitHub：OpenCode 约 236k 星、Codex CLI 约 140k 星，十个都在四天内有提交。关键差别在默认行为——Codex 沙盒+断网，OpenCode 等则很少询问就动手。老大选工具时，星数之外先看它默认敢动多少。来源：Incube",
+        "url": "https://incube.club/blog/top-github-repos-open-source-ai-coding-agents"
+      },
+      {
+        "title": "《FX戦士くるみちゃん》LINE 贴纸今天上架，Blu-ray 第1卷同日发售",
+        "note": "点缀一条：TV 动画 LINE 贴纸今晚 18:00 开始配信（70 LINE 金币/190 日元），Blu-ray 第1卷也是今天发售，14,300 日元。くるみ的爆仓表情包有着落了。来源：ASCII STARTUP",
+        "url": "https://ascii.jp/elem/000/004/464/4464593/"
+      }
+    ]
   }
 }

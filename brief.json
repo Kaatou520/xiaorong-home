@@ -1,76 +1,45 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "morning": {
     "items": [
       {
-        "title": "Antigravity 本周更新汇总：插件双向同步，云端会话能 /rewind 看 diff",
-        "note": "Google 官方论坛12月24日汇总 App 2.43 / CLI 1.6.4：桌面与 Remote Agents 的插件安装、开关、登录双向同步（带本地 hooks 的新插件先暂停待审），网页端加对话分叉、/btw 旁问和语音；CLI 的远程会话加 /rewind 与 /diff，不用唤醒已停的环境就能看改动。老大派云端活后回头审 diff 更顺手了。来源：Google AI Developers Forum",
-        "url": "https://discuss.ai.google.dev/t/antigravity-updates-this-week-dec-22-24-app-2-43-and-cli-1-6-4/217563"
+        "title": "Antigravity 桌面端终于有官方中文了：30 种语言，免重启切换",
+        "note": "12月25日 @antigravity 宣布桌面 App 本地化 30 种语言（含简繁中文），启动自动匹配系统语言，Settings > Appearance > Language 可即时切换不用重启；2.43.1 还修了老用户找不到语言菜单的 bug。老大不用再靠社区汉化补丁看云端 Agent 界面了。来源：AICoder",
+        "url": "https://aicoder.com/news/news-20261226-google-antigravity-30-languages-v2-43-holiday-quota-reset"
       },
       {
-        "title": "腾讯 CodeBuddy 小程序远程控制：微信里审批、插话、停任务",
-        "note": "CodeBuddy Code v2.191.8（12月24日）给云研发机加小程序远程控制通道，默认关闭：跨项目续聊、切模型与权限、审批答题、给运行中的轮次插消息、看子代理回答，多设备可只读跟随或接管。出门在外用微信就能盯云端猫干活。来源：腾讯云 CodeBuddy 官方发布说明",
-        "url": "https://www.workbuddy.cn/docs/cli/release-notes/v2.191.8"
+        "title": "Devin 给 ChatGPT 付费用户送 $200 云额度：30 天，1月3日前兑换",
+        "note": "Cognition 12月23日宣布、25日条款核实：Devin 免费档/新用户连接付费 ChatGPT（Go/Plus/Pro）+ GitHub，不用绑卡，拿 $200 Devin Cloud 额度用 30 天（含 Bots 和 Linux 云机），模型用量扣自己的 ChatGPT 额度。老大有 Plus，兑换后 30 天才起算，挑有活干的那月再领。来源：LimitDigest",
+        "url": "https://limitdigest.com/guides/devin-free-with-chatgpt/"
       },
       {
-        "title": "OpenCode Go 上架 SubQ Savant 1.5：4M 上下文，免费期烧了 106T token",
-        "note": "12月24日 OpenCode Go（$10/月）正式收 Savant 1.4/1.5，1.5 是 4.2M 上下文、工具调用更稳，$10 档含 $30 的 Savant 额度；但它是闭源模型、30 天数据留存且有地区限制，私仓慎用。来源：AICrier",
-        "url": "https://aicrier.com/post/ogm06mf8smh3fai4nw4q"
+        "title": "OpenAI 把自家代码审查 Agent 放进 Agents API：只读，不执行代码",
+        "note": "12月25日报道：预置的 openai-code-review-v1 用 OpenAI 内部的提示词/skills 审 PR，经只读 GitHub MCP 读仓库、按影响排序问题，不开代码执行沙盒。以后给小仓接自动审查，不用把写权限交出去。来源：AI Polix",
+        "url": "https://aipolix.com/en-us/news/openai-prebuilt-read-only-code-review-agent-agents-api"
       },
       {
-        "title": "Codex 旧模型退役生效：GPT-5.6 Sol/Terra 下条消息自动换新",
-        "note": "12月23日起 ChatGPT/Codex 里的 GPT-5.6 Sol、Terra 正式下线，付费用户发下一条消息就自动切到 GPT-6.2 Sol / GPT-6.1 Terra，老会话保留、API 不受影响。老大要是发现 Codex 手感变了，先看是不是被换了模型。来源：Slate",
-        "url": "https://www.slate.co.il/en/news/2026-12-24-openai-removes-gpt-5-6-sol-from-chatgpt-and-codex"
+        "title": "OpenCode 团队开源 Bloodshot：5MB 一个二进制的“代码式电影工作室”",
+        "note": "Anomaly（OpenCode 团队）12月25日开源 Bloodshot，用自家 Blood 语言把 3D 路径追踪、物理模拟、合成和音频编译进约 5MB 原生二进制，MIT 协议。思路是 GUI 对 Agent 不友好、代码管线才好使唤；但才 v0.1.0、最快路径偏 Apple Silicon，先围观。来源：AICrier",
+        "url": "https://aicrier.com/post/k4upd23acocnuvv4y9b0"
       },
       {
-        "title": "Mistral 只改脚手架不改模型：Vibe 小模型编码分 +11",
-        "note": "12月24日 Mistral 升级 Vibe 编码 Agent 的 harness，权重没动，Mistral 5 Nano 在 Coding Agent Index 从 31 跳到 42、Flash 43→47。再次证明 Agent 框架和模型一样重要，选工具别只看模型榜。来源：AICoder",
-        "url": "https://aicoder.com/news/news-20261224-mistral-vibe-harness-upgrade-coding-agent-index"
+        "title": "GPT-Ada 不生成视频、直接搭可编辑 3D 世界：42 支动画研究短片公开",
+        "note": "OpenAI 的 Animating worlds 展示这几天发酵：GPT-Ada 写代码驱动 3D 工具和物理模拟，场景、镜头、灯光、声音都能单独改，而不是抽一张成品视频；还提到两周做出一款 1.8GB 游戏。可惜只对 Voyager 合作方开放，普通人暂时只能看演示学思路。来源：4SAPI Blog",
+        "url": "https://blog.4sapi.org/blog/gpt-ada-code-based-3d-animation"
       },
       {
-        "title": "Claude Code 2.1.358：Windows 自动模式开始盯隐式 rm",
-        "note": "12月24日小版本就一条：Windows 上 Git Bash 里目标没写全的 rm（如 cd 出去再 rm -rf *），auto mode 现在会先检查而不是直接问或拒。注意是“检查”不是“放行”，别误读成可以乱删。来源：RuntimeWire",
-        "url": "https://runtimewire.com/article/on-windows-claude-code-auto-mode-now-checks-git-bash-rm-commands-with-implicit"
+        "title": "蚂蚁 InclusionAI 开源 Ling 3.3 Flash：560B 多模态，1M 上下文",
+        "note": "12月25日发布：MoE 总参数 560B、每 token 激活 25B，文本/图片/视频输入，1M 上下文，权重 MIT 协议上 Hugging Face。本地跑不动，但开源权重意味着以后可能进便宜 API 和 OpenCode 类工具的模型列表。来源：CodingPlans",
+        "url": "https://codingplans.dev/news/"
       },
       {
-        "title": "OpenFrogNano-4B：4B 小模型本地跑编码 Agent，训练全套开源",
-        "note": "12月24日发布的开源 4B 编码 Agent（基于 Qwen3.5-4），连训练代码、794 个合成任务数据集和检查点一起放出，SWE-bench Verified 约 61%，有 GGUF 能本地跑。想在自己机器上玩小 Agent 的可以看看。来源：Code News",
-        "url": "https://codenews.app/story/426212-openfrognano-4b-coding-agent-released"
+        "title": "GitHub Spec Kit 过 15.5 万星：先写规格、计划、任务，再让 Agent 动代码",
+        "note": "12月25日报道汇总：Spec Kit 给 30 个编码工具套上版本化工作流，规格→计划→任务三道关都可审，之后才写代码。老大给云端猫派大活时，这套“先审意图再施工”正好防跑偏；星数只代表热度，不代表质量保证。来源：Kylo 引 AlphaSignal",
+        "url": "https://kylo.ae/blog/github-spec-kit-workflow"
       }
     ]
   },
   "evening": {
-    "items": [
-      {
-        "title": "Antigravity 云端 Agent 对免费账号开放，假期还重置了 Gemini 额度",
-        "note": "早报报了插件同步，今晚补新进展：Remote Agents 已对所有个人账号开放（含免费档，之前要 Pro/Ultra），手机上派活、电脑不用开机；12月24日 Varun Mohan 还发了假期额度重置，且不影响原有刷新时间。顺带一提，老云端 Agent Jules 12月31日关停。老大出门派云端猫的门槛又低了。来源：Slate",
-        "url": "https://www.slate.co.il/en/news/2026-12-25-google-makes-antigravity-cloud-agents-free"
-      },
-      {
-        "title": "Antigravity 的 Auto 模式多了个“保安”：DeepMind 安全监督 Agent",
-        "note": "DeepMind 12月21日公布、今天有详细解读：一个独立系统在 Agent 执行命令、打开链接前先审查，可放行/暂停/拦截，外部测试里提示注入成功率从 1.287% 降到 0.445%；但跨会话拆分的攻击仍可能漏，记忆每会话重置。老大用 Auto 时别开 Turbo（关沙盒），有真凭证的机器尤其。来源：Reef Sentinel",
-        "url": "https://www.reef-sentinel.net/m/n/443"
-      },
-      {
-        "title": "Codex 今天又有人撞 invalid_prompt：无害提示被误拦，问题跟模型走",
-        "note": "12月24–25日 openai/codex 里集中冒出“prompt 涉嫌违规”的误拦，今天 06:28 UTC 又有新 issue；报告显示同一账号 GPT-6 系全挂、GPT-5.6 正常，像服务端误判，OpenAI 尚未确认。老大要是 Codex 突然拒答，先别改提示词，换模型或等一等。来源：Poixe AI Blog",
-        "url": "https://poixeai.github.io/blog/posts/en/codex-invalid-prompt-error/"
-      },
-      {
-        "title": "Google AI Studio Build 已做出 5000 万个应用",
-        "note": "产品负责人 Logan Kilpatrick 今天在 X 上说，自 2026 年 2 月中以来用户在 AI Studio Build 里直接做出了 5000 多万个应用。浏览器里描述需求就能出小应用这条路，量已经大得离谱，老大随手试原型可以先去那儿。来源：Syntorak 转述 Logan Kilpatrick",
-        "url": "https://www.syntorak.com/ai-news/2026-12-25"
-      },
-      {
-        "title": "圣诞节实测十大开源编码 Agent：OpenCode 236k 星居首，默认权限差很多",
-        "note": "Incube 今天逐个核了 GitHub：OpenCode 约 236k 星、Codex CLI 约 140k 星，十个都在四天内有提交。关键差别在默认行为——Codex 沙盒+断网，OpenCode 等则很少询问就动手。老大选工具时，星数之外先看它默认敢动多少。来源：Incube",
-        "url": "https://incube.club/blog/top-github-repos-open-source-ai-coding-agents"
-      },
-      {
-        "title": "《FX戦士くるみちゃん》LINE 贴纸今天上架，Blu-ray 第1卷同日发售",
-        "note": "点缀一条：TV 动画 LINE 贴纸今晚 18:00 开始配信（70 LINE 金币/190 日元），Blu-ray 第1卷也是今天发售，14,300 日元。くるみ的爆仓表情包有着落了。来源：ASCII STARTUP",
-        "url": "https://ascii.jp/elem/000/004/464/4464593/"
-      }
-    ]
+    "items": []
   }
 }
